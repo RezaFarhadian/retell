@@ -1,0 +1,10 @@
+{
+  "name": "retell-react-engineer-package",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node dist/test/run-tests.js"
+  }
+}
